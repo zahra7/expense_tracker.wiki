@@ -55,7 +55,7 @@
 * Data Access Layer (DAL): Interacts with the database (e.g., CRUD operations).
 * Database: Stores persistent data (expenses, categories, budgets).
 ### 2. Component Diagram
-![Component Diagram](https://github.com/zahra7/expense_tracker/blob/main/component-diagram.png)
+![Component Diagram](https://github.com/zahra7/expense_tracker/blob/main/imgs/component-diagram.png)
 
 # Data Design
 ### 1. Expense
@@ -73,10 +73,10 @@
 * Category (Foreign Key)
 * Amount
 
-![Data Design](https://github.com/zahra7/expense_tracker/blob/main/data-diagram.png)
+![Data Design](https://github.com/zahra7/expense_tracker/blob/main/imgs/data-diagram.png)
 
 # Use Case Scenarios
-![Uses cases](https://github.com/zahra7/expense_tracker/blob/main/uses-diagram.png)
+![Uses cases](https://github.com/zahra7/expense_tracker/blob/main/imgs/uses-diagram.png)
 
 # Class Diagram
-![Class Diagram](https://github.com/zahra7/expense_tracker/blob/main/class-diagram.png)
+![Class Diagram](https://github.com/zahra7/expense_tracker/blob/main/imgs/class-diagram.png)
